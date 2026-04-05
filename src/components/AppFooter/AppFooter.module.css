@@ -1,0 +1,13 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.note {
+  font-size: 13px;
+  color: var(--text);
+}

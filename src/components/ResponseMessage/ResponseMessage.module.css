@@ -1,0 +1,16 @@
+.wrapper {
+  display: flex;
+  justify-content: flex-start;
+  padding: 4px 0;
+}
+
+.bubble {
+  max-width: 70%;
+  padding: 10px 14px;
+  border-radius: 18px 18px 18px 4px;
+  background: var(--code-bg);
+  color: var(--text-h);
+  font-size: 15px;
+  line-height: 1.5;
+  word-break: break-word;
+}
