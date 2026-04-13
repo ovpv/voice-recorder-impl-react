@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "extendable-media-recorder": "^9.2.37",
+    "extendable-media-recorder-wav-encoder": "^7.0.137",
     "jotai": "^2.19.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
